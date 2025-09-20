@@ -1,0 +1,11 @@
+[book]
+authors = ["CARFI Contributors"]
+language = "en"
+multilingual = false
+src = "src"
+title = "CARFI Monorepo Ops"
+
+[output.html]
+site-url = "/monorepo-ops/"
+git-repository-url = "https://github.com/ethereum-CARFI/CARFI/tree/develop/ops/book"
+edit-url-template = "https://github.com/ethereum-CARFI/CARFI/tree/develop/ops/book/{path}"
